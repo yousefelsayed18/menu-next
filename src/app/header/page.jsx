@@ -17,7 +17,7 @@ export default function Header() {
   }
   function filterBySearch(word) {
     if (word !== "") {
-      const newArr = meals.includes((item) => item.title == word);
+      const newArr = meals.filter((item) => item.title == word);
       setFood(newArr);
     }
   }

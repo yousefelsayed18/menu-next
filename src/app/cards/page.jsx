@@ -29,7 +29,7 @@ import { useState } from "react";
 
 const ExpandMore = styled((props) => {
   const { expand, ...other } = props;
-  return <IconButton {...other} />;
+  return <IconButton {...other} />; 
 })(({ theme }) => ({
   marginLeft: "auto",
   transition: theme.transitions.create("transform", {
