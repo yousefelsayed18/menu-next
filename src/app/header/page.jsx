@@ -31,7 +31,7 @@ export default function Header() {
           <div className=" w-[20%] h-2 bg-[#1C3D5A] m-auto mt-2 "></div>
         </div>
         <div className=" flex gap-3 justify-center mt-4">
-          {allCategorys.length >= 1
+          {allCategorys?.length >= 1
             ? allCategorys.map((btn) => (
                 <Button
                   onClick={() => filterCategory(btn)}

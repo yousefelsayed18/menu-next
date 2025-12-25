@@ -56,7 +56,7 @@ export default function Cards({Food}) {
   return (
     <>
       <div className=" flex flex-wrap justify-around gap-2 mt-10 w-[90%] m-auto bg-[#]">
-        {Food.length >= 1 ? (
+        {Food?.length >= 1 ? (
           Food.map((eat) => (
             <Card
               key={eat.id}
